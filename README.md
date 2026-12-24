@@ -1,8 +1,8 @@
-# Hi, I'm Rishab
+# Hi, I'm rish
 
 
 
-![Galaxy](https://i.giphy.com/VDMgQfvY4s9twR9WUk.webp)
+![Ouroboros](https://c.tenor.com/3Hd5PxdV9BMAAAAd/tenor.gif)
 
 
 I'm interested in software development, systems programming, and quant finance!
