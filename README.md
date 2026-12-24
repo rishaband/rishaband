@@ -1,7 +1,6 @@
 # Hi, I'm Rishab
 
 
-![Nyan Cat](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWR0enE2OW5mNXludDZyM290MHEwdTIzMDNkbm80eXUwOHF2aGk0cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YS57N6teaevJASvcMA/giphy.gif)
 
 ![Galaxy](https://i.giphy.com/VDMgQfvY4s9twR9WUk.webp)
 
