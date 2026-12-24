@@ -7,12 +7,11 @@
 
 
 
-I'm interested in software development and quant finance!
+I'm interested in software development, systems programming, and quant finance!
 
 ## About Me  
-- Working as a Quant developer @watstreet
-- studying computer engineering at the university of waterloo
-- previously @ford, @johnson&johnson, @day5, @ardian, @stealth 
+- studying electrical & computer engineering at the university of waterloo
+- previously @aws, @ford, @j&j .....
 
 
 ## Get In Touch
